@@ -5,11 +5,12 @@ If you have an OEM issue that you'd like to share with others, please follow the
 2. Choose the category that you think is the most relevant to your issue
 3. Compose your issue report according to the following format:   
 * _Summary_  
-* _Related APIs, libraries or classes_  
+* _Related APIs, libraries and/or classes_  
 * _Problematical devices (e.g. Samsung Galaxy Note 9 / OneUI2 Android 10)_  
 * _Procedure / Technical Context_  
 * _Expected result / Result on other devices_  
-* _Results on problematic devices_  
+* _Results on problematic devices_
+* _Related Stackoverflow questions (if any)_  
 * _Solutions / Workarounds (if any)_  
 
    Here is an [example](https://github.com/OyaCanli/awesome-android-oem-issues/discussions/5)   
